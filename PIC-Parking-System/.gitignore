@@ -1,0 +1,40 @@
+# ---- MPLAB X / XC8 build output ----
+build/
+dist/
+debug/
+nbproject/private/
+nbproject/Makefile-*
+nbproject/Package-*
+*.o
+*.p1
+*.d
+*.pre
+*.sdb
+*.sym
+*.cmf
+*.cof
+*.elf
+*.lst
+*.map
+*.obj
+*.rlf
+*.hxl
+*.mum
+*.as
+*.dep
+funclist
+
+# ---- Proteus temporary / backup files ----
+*.pdsbak
+*.DSN.bak
+*.workspace
+Last Loaded *.pdsbak
+*.SDF
+*.HEX.bak
+
+# ---- Windows / editor junk ----
+Thumbs.db
+desktop.ini
+.vscode/
+*.tmp
+~$*
